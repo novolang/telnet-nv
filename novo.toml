@@ -1,6 +1,6 @@
 [package]
 name        = "telnet-nv"
-version     = "0.1.0"
+version     = "0.1.1"
 description = "Telnet for novo-lang over bytes the caller moves: the Network Virtual Terminal and its commands (RFC 854), option negotiation by the Q method so that it cannot loop (RFC 855, RFC 1143), subnegotiation, and the options ECHO, SUPPRESS-GO-AHEAD, BINARY, END-OF-RECORD, NAWS, TERMINAL-TYPE, TERMINAL-SPEED, NEW-ENVIRON and COM-PORT-CONTROL (RFC 2217, a serial port over Telnet), for a client or a server. No sockets and no allocation."
 license     = "Apache-2.0"
 stability   = "experimental"

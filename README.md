@@ -59,7 +59,7 @@ fn main() [io]
     var c = telnetsess.tel_client()
     // IAC DO ECHO, IAC DO NAWS, IAC WILL ECHO, IAC WILL SGA.
     for b in [255, 253, 1, 255, 253, 31, 255, 251, 1, 255, 251, 3]
-        let _ = telnetsess.tel_rx_byte(var c, b)
+        telnetsess.tel_rx_byte(var c, b)
     var n = 0
     var last = 0
     for _i in 0..40
@@ -72,7 +72,7 @@ fn main() [io]
     // "ok", a lone carriage return, "!", then a carriage return and a line feed.
     var out: telnetwire.TelBuf = Vec.new()
     for b in [111, 107, 13, 33, 13, 10]
-        let _ = telnetsess.tel_data(var c, b, var out)
+        telnetsess.tel_data(var c, b, var out)
     println("${out.len()} ${out[3]}")   // 7 0
 ```
 
